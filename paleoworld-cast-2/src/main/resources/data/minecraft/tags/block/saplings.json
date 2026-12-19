@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "paleoworld:lepidodendron_sapling",
+  "paleoworld:sigillaria_sapling",
+  "paleoworld:tree_fern_sapling",
+  "paleoworld:cycad_sapling",
+  "paleoworld:araucaria_sapling"
+ ]
+}

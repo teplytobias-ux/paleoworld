@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  "paleoworld:carboniferous_forest",
+  "paleoworld:cretaceous_shore",
+  "paleoworld:volcanic_plains",
+  "paleoworld:primordial_sea"
+ ]
+}

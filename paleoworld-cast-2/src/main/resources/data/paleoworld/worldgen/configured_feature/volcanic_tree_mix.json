@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:random_selector",
+ "config": {
+  "features": [
+   {
+    "chance": 0.4,
+    "feature": "paleoworld:araucaria_checked"
+   },
+   {
+    "chance": 0.4,
+    "feature": "paleoworld:cycad_checked"
+   }
+  ],
+  "default": "paleoworld:tree_fern_checked"
+ }
+}

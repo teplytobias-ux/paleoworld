@@ -1,0 +1,26 @@
+{
+ "schemaVersion": 1,
+ "id": "paleoworld",
+ "version": "${version}",
+ "name": "Paleoworld",
+ "description": "Prehistoric overworld: Carboniferous forests, Cretaceous shores, volcanic plains.",
+ "authors": [
+  "You"
+ ],
+ "license": "MIT",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.paleoworld.Paleoworld"
+  ],
+  "client": [
+   "com.paleoworld.PaleoworldClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.16.0",
+  "minecraft": "~1.21.1",
+  "java": ">=21",
+  "fabric-api": "*"
+ }
+}
