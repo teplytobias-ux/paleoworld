@@ -11,9 +11,11 @@ jobs:
       - name: Merge project parts
         run: |
           mkdir merged
-          cp -r paleoworld-cast-1/. merged/
-          cp -r paleoworld-cast-2/. merged/
-          cp -r paleoworld-cast-3/. merged/
+          for d in paleoworld-cast-*/; do
+            cp -r "$d". merged/
+            n=$(basename "$d")
+            if [ -d "$d$n" ]; then cp -r "$d$n/." merged/; fi
+          done
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
