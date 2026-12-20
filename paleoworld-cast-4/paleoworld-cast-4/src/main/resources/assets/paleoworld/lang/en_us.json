@@ -1,0 +1,22 @@
+{
+ "itemGroup.paleoworld": "Paleoworld",
+ "block.paleoworld.lepidodendron_log": "Lepidodendron Log",
+ "block.paleoworld.lepidodendron_leaves": "Lepidodendron Leaves",
+ "block.paleoworld.lepidodendron_sapling": "Lepidodendron Sapling",
+ "block.paleoworld.sigillaria_log": "Sigillaria Log",
+ "block.paleoworld.sigillaria_leaves": "Sigillaria Leaves",
+ "block.paleoworld.sigillaria_sapling": "Sigillaria Sapling",
+ "block.paleoworld.tree_fern_log": "Tree Fern Log",
+ "block.paleoworld.tree_fern_leaves": "Tree Fern Leaves",
+ "block.paleoworld.tree_fern_sapling": "Tree Fern Sapling",
+ "block.paleoworld.cycad_log": "Cycad Log",
+ "block.paleoworld.cycad_leaves": "Cycad Leaves",
+ "block.paleoworld.cycad_sapling": "Cycad Sapling",
+ "block.paleoworld.araucaria_log": "Araucaria Log",
+ "block.paleoworld.araucaria_leaves": "Araucaria Leaves",
+ "block.paleoworld.araucaria_sapling": "Araucaria Sapling",
+ "biome.paleoworld.carboniferous_forest": "Carboniferous Forest",
+ "biome.paleoworld.cretaceous_shore": "Cretaceous Shore",
+ "biome.paleoworld.volcanic_plains": "Volcanic Plains",
+ "biome.paleoworld.primordial_sea": "Primordial Sea"
+}

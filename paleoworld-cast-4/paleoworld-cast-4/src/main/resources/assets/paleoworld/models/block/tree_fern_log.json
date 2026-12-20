@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "paleoworld:block/tree_fern_log_top",
+  "side": "paleoworld:block/tree_fern_log"
+ }
+}

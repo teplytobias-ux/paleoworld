@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_horizontal",
+ "textures": {
+  "end": "paleoworld:block/lepidodendron_log_top",
+  "side": "paleoworld:block/lepidodendron_log"
+ }
+}

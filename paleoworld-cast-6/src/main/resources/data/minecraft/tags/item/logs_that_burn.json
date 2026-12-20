@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "paleoworld:lepidodendron_log",
+  "paleoworld:sigillaria_log",
+  "paleoworld:tree_fern_log",
+  "paleoworld:cycad_log",
+  "paleoworld:araucaria_log"
+ ]
+}

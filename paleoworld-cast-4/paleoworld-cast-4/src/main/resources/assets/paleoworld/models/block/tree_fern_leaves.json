@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/leaves",
+ "textures": {
+  "all": "paleoworld:block/tree_fern_leaves"
+ }
+}

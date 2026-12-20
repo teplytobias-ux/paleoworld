@@ -1,0 +1,22 @@
+{
+ "itemGroup.paleoworld": "Prehistorický svět",
+ "block.paleoworld.lepidodendron_log": "Kmen: Lepidodendron",
+ "block.paleoworld.lepidodendron_leaves": "Listí: Lepidodendron",
+ "block.paleoworld.lepidodendron_sapling": "Sazenice: Lepidodendron",
+ "block.paleoworld.sigillaria_log": "Kmen: Sigillárie",
+ "block.paleoworld.sigillaria_leaves": "Listí: Sigillárie",
+ "block.paleoworld.sigillaria_sapling": "Sazenice: Sigillárie",
+ "block.paleoworld.tree_fern_log": "Kmen: Kapradina stromová",
+ "block.paleoworld.tree_fern_leaves": "Listí: Kapradina stromová",
+ "block.paleoworld.tree_fern_sapling": "Sazenice: Kapradina stromová",
+ "block.paleoworld.cycad_log": "Kmen: Cykas",
+ "block.paleoworld.cycad_leaves": "Listí: Cykas",
+ "block.paleoworld.cycad_sapling": "Sazenice: Cykas",
+ "block.paleoworld.araucaria_log": "Kmen: Araukárie",
+ "block.paleoworld.araucaria_leaves": "Listí: Araukárie",
+ "block.paleoworld.araucaria_sapling": "Sazenice: Araukárie",
+ "biome.paleoworld.carboniferous_forest": "Karbonský les",
+ "biome.paleoworld.cretaceous_shore": "Křídový břeh",
+ "biome.paleoworld.volcanic_plains": "Sopečná pláň",
+ "biome.paleoworld.primordial_sea": "Pravěké moře"
+}

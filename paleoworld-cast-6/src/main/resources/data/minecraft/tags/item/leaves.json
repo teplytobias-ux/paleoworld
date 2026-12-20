@@ -1,0 +1,10 @@
+{
+ "replace": false,
+ "values": [
+  "paleoworld:lepidodendron_leaves",
+  "paleoworld:sigillaria_leaves",
+  "paleoworld:tree_fern_leaves",
+  "paleoworld:cycad_leaves",
+  "paleoworld:araucaria_leaves"
+ ]
+}

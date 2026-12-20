@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:block/leaves",
+ "textures": {
+  "all": "paleoworld:block/lepidodendron_leaves"
+ }
+}
